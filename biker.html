@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biker Gear Guide — Support 81 Stores & Original Biker Apparel</title>
+<meta name="description" content="A curated guide to official Hells Angels Support 81 charter stores, plus original biker apparel — dark country, outlaw and motorcycle style. Find the best biker hoodies and t-shirts.">
+<meta name="keywords" content="biker gear, support 81, hells angels support gear, biker hoodie, biker t-shirt, dark country apparel, outlaw clothing, motorcycle merchandise">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://equilibrium9633-ctrl.github.io/vibefinds-store/biker.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Biker Gear Guide — Support 81 Stores & Original Apparel">
+<meta property="og:description" content="Curated guide to official Support 81 charter stores + original biker apparel.">
+<meta property="og:url" content="https://equilibrium9633-ctrl.github.io/vibefinds-store/biker.html">
+<link rel="stylesheet" href="store.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Vibe&nbsp;Finds</div>
+  <nav class="nav-links"><a href="index.html">Shop</a> <a href="biker.html">Biker Gear</a></nav>
+</header>
+
+<section class="banner">
+  <h1>Biker Gear Guide</h1>
+  <p>Official Support 81 charter stores + original biker apparel — all in one place.</p>
+</section>
+
+<main>
+  <h2 class="section-title">🏍️ Official Hells Angels Support 81 Stores</h2>
+  <p class="small" style="margin-bottom:18px">We link directly to each charter's official store. No markup, no resale — buy straight from the source.</p>
+  <div class="products">
+    <article class="product"><div class="thumb">🅱️</div><div class="info">
+      <h3>81 Berdoo — Support Gear</h3><p class="small">Official Berdoo charter support gear: tees, hoodies, mugs.</p>
+      <a class="buy" href="https://www.81berdoo.com/supportgear" target="_blank" rel="noopener">Visit store →</a></div></article>
+    <article class="product"><div class="thumb">🌉</div><div class="info">
+      <h3>SYL81 — Daly City</h3><p class="small">HAMC Daly City official support store: tees, hoodies, patches.</p>
+      <a class="buy" href="https://syl81.com/" target="_blank" rel="noopener">Visit store →</a></div></article>
+    <article class="product"><div class="thumb">⚡</div><div class="info">
+      <h3>RSIDE 81 — Riverside</h3><p class="small">Hells Angels Riverside support gear.</p>
+      <a class="buy" href="https://rside81.com/" target="_blank" rel="noopener">Visit store →</a></div></article>
+    <article class="product"><div class="thumb">🐴</div><div class="info">
+      <h3>Haney Hawgs — Official Supplier</h3><p class="small">Official supplier of Support 81 merchandise: hoodies, tees, buckles.</p>
+      <a class="buy" href="https://haneyhawgs.ca/" target="_blank" rel="noopener">Visit store →</a></div></article>
+    <article class="product"><div class="thumb">🌍</div><div class="info">
+      <h3>Support 81 Europe</h3><p class="small">European official merch: caps, tees, vests, jewelry.</p>
+      <a class="buy" href="https://support81.es/it/" target="_blank" rel="noopener">Visit store →</a></div></article>
+    <article class="product"><div class="thumb">🌲</div><div class="info">
+      <h3>Hells Angels Seattle</h3><p class="small">Seattle charter store: shirts, hoodies, windbreakers.</p>
+      <a class="buy" href="https://www.hellsangelsseattle.com/store" target="_blank" rel="noopener">Visit store →</a></div></article>
+  </div>
+
+  <h2 class="section-title" style="margin-top:50px">🔥 Original Biker Apparel (our own brand)</h2>
+  <p class="small" style="margin-bottom:18px">Dark country, outlaw and biker style — designed and printed by us. 100% original, no trademark issues.</p>
+  <div class="products" id="apparel"></div>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Vibe Finds · Biker Gear Guide</p>
+  <p class="small">We are not affiliated with Hells Angels MC. Links point to official charter stores.</p>
+</footer>
+
+<script>
+const APPAREL = [
+  { emoji:"👕", name:"Dark Country Biker T-Shirt", price:29.99, tag:"Original" },
+  { emoji:"🧥", name:"Outlaw Support Hoodie", price:54.99, tag:"Best Seller" },
+  { emoji:"🧢", name:"Ride Hard Biker Cap", price:24.99, tag:"New" },
+  { emoji:"👖", name:"Motorcycle Club Denim Vest", price:69.99, tag:"Original" },
+  { emoji:"🧣", name:"Dark Country Bandana", price:14.99, tag:"New" },
+  { emoji:"👝", name:"Biker Leather Wallet", price:39.99, tag:"Original" },
+];
+document.getElementById('apparel').innerHTML = APPAREL.map(p => `
+  <article class="product"><div class="thumb">${p.emoji}<span class="tag">${p.tag}</span></div>
+  <div class="info"><h3>${p.name}</h3><div><span class="price">$${p.price.toFixed(2)}</span></div>
+  <a class="buy" href="index.html">Order →</a></div></article>`).join('');
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
