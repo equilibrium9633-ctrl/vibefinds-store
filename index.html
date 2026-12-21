@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibe Finds — Trending Products, Fast Shipping</title>
+<meta name="description" content="Shop the best-selling trending products of 2026. High demand, fast shipping, free delivery over $50.">
+<meta name="keywords" content="trending products, best sellers, shapewear, spin scrubber, gadgets, home finds">
+<link rel="stylesheet" href="store.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Vibe&nbsp;Finds</div>
+  <div class="search"><input type="text" placeholder="Search products…" id="q"></div>
+  <div class="cart" id="cartBtn">🛒 <span id="cart-count">0</span></div>
+</header>
+
+<section class="banner">
+  <h1>Trending finds, delivered fast</h1>
+  <p>The best-selling products of 2026 — proven demand, free shipping over $50.</p>
+</section>
+
+<main>
+  <h2 class="section-title">🔥 Best Sellers</h2>
+  <div class="products" id="products"></div>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Vibe Finds · Ships worldwide · 14-day returns</p>
+  <p class="small">Prices in USD. Delivery 7–15 business days. Secure checkout.</p>
+</footer>
+
+<!-- Cart / Checkout drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h2>Your Cart</h2>
+    <button id="closeDrawer">✕</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-total">Total: <span id="cartTotal">$0.00</span></div>
+  <form id="checkoutForm" class="checkout">
+    <input type="text" id="cName" placeholder="Full name" required>
+    <input type="email" id="cEmail" placeholder="Email" required>
+    <input type="text" id="cAddress" placeholder="Shipping address" required>
+    <input type="text" id="cCity" placeholder="City, ZIP" required>
+    <input type="text" id="cCountry" placeholder="Country" required>
+    <button type="submit" class="buy">Place order</button>
+    <p class="small">You'll receive a confirmation email. We ship within 7–15 days.</p>
+  </form>
+</div>
+<div class="overlay" id="overlay"></div>
+
+<script src="store.js"></script>
+</body>
+</html>
