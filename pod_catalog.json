@@ -1,0 +1,16 @@
+{
+  "_note": "Printful catalog IDs (real). base = Printful base cost USD (incl. print), price = our retail. Margin = price - base.",
+  "currency": "USD",
+  "products": [
+    { "key": "tee_darkcountry", "printful_id": 145, "name": "Dark Country Biker T-Shirt", "brand": "Gildan 64000 Softstyle", "base": 8.79, "price": 29.99, "variants": ["S","M","L","XL","2XL"], "tags": ["biker","dark country","outlaw","motorcycle"] },
+    { "key": "tee_outlaw", "printful_id": 145, "name": "Outlaw Support T-Shirt", "brand": "Gildan 64000 Softstyle", "base": 8.79, "price": 27.99, "variants": ["S","M","L","XL","2XL"], "tags": ["outlaw","support","biker"] },
+    { "key": "hoodie_heavy", "printful_id": 77, "name": "Outlaw Support Hoodie", "brand": "Gildan 18500 Heavy Blend", "base": 18.15, "price": 54.99, "variants": ["S","M","L","XL","2XL"], "tags": ["hoodie","biker","dark country"] },
+    { "key": "hoodie_sponge", "printful_id": 175, "name": "Ride Hard Premium Hoodie", "brand": "Bella+Canvas 3719 Sponge Fleece", "base": 24.50, "price": 64.99, "variants": ["S","M","L","XL","2XL"], "tags": ["premium hoodie","biker","motorcycle"] },
+    { "key": "zip_hoodie", "printful_id": 66, "name": "Motorcycle Club Zip Hoodie", "brand": "Gildan 18600 Heavy Blend Zip", "base": 21.00, "price": 62.99, "variants": ["S","M","L","XL","2XL"], "tags": ["zip hoodie","biker club"] },
+    { "key": "sweatshirt", "printful_id": 49, "name": "Dark Country Crewneck", "brand": "Gildan 18000 Heavy Blend", "base": 14.20, "price": 44.99, "variants": ["S","M","L","XL","2XL"], "tags": ["sweatshirt","dark country"] },
+    { "key": "tank", "printful_id": 39, "name": "Biker Tank Top", "brand": "Bella+Canvas 3480 Jersey Tank", "base": 9.50, "price": 27.99, "variants": ["S","M","L","XL"], "tags": ["tank","biker","summer"] },
+    { "key": "mug", "printful_id": 68, "name": "Support 81 Coffee Mug", "brand": "Mug 11oz", "base": 6.50, "price": 19.99, "variants": ["11oz"], "tags": ["mug","biker","support"] },
+    { "key": "poster_v", "printful_id": 282, "name": "Biker Art Poster", "brand": "Matte Vertical Poster", "base": 6.00, "price": 24.99, "variants": ["12x18","18x24","24x36"], "tags": ["poster","biker art","dark country"] },
+    { "key": "bomber", "printful_id": 433, "name": "All-Over Print Bomber Jacket", "brand": "Men's Bomber (AOP)", "base": 38.00, "price": 89.99, "variants": ["S","M","L","XL","2XL"], "tags": ["jacket","biker","premium"] }
+  ]
+}

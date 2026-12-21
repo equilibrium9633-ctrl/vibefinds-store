@@ -62,11 +62,15 @@
 <script>
 const APPAREL = [
   { emoji:"👕", name:"Dark Country Biker T-Shirt", price:29.99, tag:"Original" },
+  { emoji:"👕", name:"Outlaw Support T-Shirt", price:27.99, tag:"Original" },
   { emoji:"🧥", name:"Outlaw Support Hoodie", price:54.99, tag:"Best Seller" },
-  { emoji:"🧢", name:"Ride Hard Biker Cap", price:24.99, tag:"New" },
-  { emoji:"👖", name:"Motorcycle Club Denim Vest", price:69.99, tag:"Original" },
-  { emoji:"🧣", name:"Dark Country Bandana", price:14.99, tag:"New" },
-  { emoji:"👝", name:"Biker Leather Wallet", price:39.99, tag:"Original" },
+  { emoji:"🧥", name:"Ride Hard Premium Hoodie", price:64.99, tag:"Premium" },
+  { emoji:"🧥", name:"Motorcycle Club Zip Hoodie", price:62.99, tag:"Original" },
+  { emoji:"👖", name:"Dark Country Crewneck", price:44.99, tag:"Original" },
+  { emoji:"🎽", name:"Biker Tank Top", price:27.99, tag:"Summer" },
+  { emoji:"☕", name:"Support 81 Coffee Mug", price:19.99, tag:"New" },
+  { emoji:"🖼️", name:"Biker Art Poster", price:24.99, tag:"New" },
+  { emoji:"🧥", name:"All-Over Print Bomber Jacket", price:89.99, tag:"Premium" },
 ];
 document.getElementById('apparel').innerHTML = APPAREL.map(p => `
   <article class="product"><div class="thumb">${p.emoji}<span class="tag">${p.tag}</span></div>

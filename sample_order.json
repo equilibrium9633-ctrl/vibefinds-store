@@ -1,0 +1,5 @@
+{
+  "recipient": {"name":"Max Mustermann","address1":"Hauptstr. 5","city":"Berlin","zip":"10115","country_code":"DE","email":"max@example.com"},
+  "items": [{"variant_id": 4011, "quantity": 1}, {"variant_id": 4012, "quantity": 2}],
+  "retail_costs": {"currency":"USD","subtotal":"109.97"}
+}
