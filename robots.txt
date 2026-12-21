@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://equilibrium9633-ctrl.github.io/vibefinds-store/sitemap.xml
